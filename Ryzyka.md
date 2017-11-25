@@ -2,7 +2,7 @@
 * Projekt dopasowany do potrzeb Klientów (ŚREDNIE). 
 * Projekt dopasowany do profilu Dostawcy (NISKIE).
 * Oczekiwania klientów na dostarczany produkt (NISKIE).
-# Ryzyka dotyczące podejmowania decyzji
+# Wpływ na działalność przedsiębiorstwa (BU)
 * Wpływ polityczny (WYSOKI)
 * Dogodny termin dostarczenia (NISKIE)
 * Użyta technologia (ŚREDNIE)
@@ -16,14 +16,14 @@
 * Harmonogram dewelopmentu (NISKIE)
 # Charakterystyka Produktu
 * Stabilność wymagań (NISKIE)
-# Development Proces
+# Development Proces (PR)
 * Wczesna wykrywanie błędów (ŚREDNIE)
 * Wykrywanie defektów (ŚREDNIE)
-# Środowisko deweloperskie
+# Środowisko rozwojowe (DE)
 * Dostępność narzędzi (NISKIE)
 * Wsparcie partnerów (NISKIE)
 * Ustalenie warunków kontraktu (ŚREDNIE)
-# Ludzie 
+# Zespół projektowy (ST) 
 * Niedoświadczenie członków zespołu (ŚREDNIE)
 * Nieodpowiednio przeszkoleni członkowie zespołu (ŚREDNIE)
 * Brak specjalistycznych umiejętności koniecznych do projektu (ŚREDNIE)
