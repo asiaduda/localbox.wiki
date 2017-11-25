@@ -22,4 +22,9 @@
 # nfShUS
 * Dostępność narzędzi (NISKIE)
 * Wsparcie partnerów (NISKIE)
-* Ustalenie warunków kontraktu (Ś) 
+* Ustalenie warunków kontraktu (ŚREDNIE)
+# Ludzie 
+* Niedoświadczenie członków zespołu (ŚREDNIE)
+* Nieodpowiednio przeszkoleni członkowie zespołu (ŚREDNIE)
+* Brak specjalistycznych umiejętności koniecznych do projektu (ŚREDNIE)
+
