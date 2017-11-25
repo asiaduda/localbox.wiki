@@ -1,0 +1,25 @@
+# Misja i cele
+* Projekt dopasowany do potrzeb Klientów (ŚREDNIE). 
+* Projekt dopasowany do profilu Dostawcy (NISKIE).
+* Oczekiwania klientów na dostarczany produkt (NISKIE).
+# Ryzyka
+* Wpływ polityczny (WYSOKI)
+* Dogodny termin dostarczenia (NISKIE)
+* Użyta technologia (ŚREDNIE)
+* Dostosowanie do użytkownika (NISKIE)
+# Charakterystyka projektu
+* Rozmiar projektu (ŚREDNIE)
+* Reużywalność komponentów (NISKIE)
+* Dostarczane komponenty (WYSOKIE)
+* Rozmiar budżetu (WYSOKIE)
+* Ograniczenia budżetowe (WYSOKIE)
+* Harmonogram dewelopmentu (NISKIE)
+# Charakterystyka Produktu
+* Stabilność wymagań (NISKIE)
+# Development Proces
+* Wczesna wykrywanie błędów (ŚREDNIE)
+* Wykrywanie defektów (ŚREDNIE)
+# nfShUS
+* Dostępność narzędzi (NISKIE)
+* Wsparcie partnerów (NISKIE)
+* Ustalenie warunków kontraktu (Ś) 
