@@ -7,7 +7,7 @@
 * Dogodny termin dostarczenia (NISKIE)
 * Użyta technologia (ŚREDNIE)
 * Dostosowanie do użytkownika (NISKIE)
-# Charakterystyka projektu
+# Charakterystyka projektu (CP)
 * Rozmiar projektu (ŚREDNIE)
 * Reużywalność komponentów (NISKIE)
 * Dostarczane komponenty (WYSOKIE)
