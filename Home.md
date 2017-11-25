@@ -1,1 +1,5 @@
 Use Case 1
+Klient napotyka ekran w widocznym miejscu (przystanek autobusowy, oddzielna tablica informacyjna). Użytkownik tapnie w ekran dotykowy i aktywuje się mapa otoczenia z aktywnymi punktami lokalnymi współpracującymi w programie. Widoczne dla klienta są nazwy i kategoria punktu. Klient wybiera punkt i zostaje wyświetlony komunikat opisujący dokładnie punkt. Klient odchodzi od ekranu i po 30 sekundach bezczynności ekran przełącza się w "tryb reklamy"
+
+Use Case 2
+Klient napotyka ekran w widocznym miejscu (przystanek autobusowy, oddzielna tablica informacyjna). Użytkownik tapnie w ekran dotykowy i aktywuje się mapa otoczenia z aktywnymi punktami lokalnymi współpracującymi w programie. Klient wybiera zakładkę "apteki" i pojawiają się apteki na mapie. Klient tapnie w najbliższą i czyta godziny otwarcia. Odchodzi od ekranu i ekran wygasa po 30 sekundach.
