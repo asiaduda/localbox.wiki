@@ -1,4 +1,4 @@
-# Misja i cele
+# Misja i cele (MC)
 * Projekt dopasowany do potrzeb Klientów (ŚREDNIE). 
 * Projekt dopasowany do profilu Dostawcy (NISKIE).
 * Oczekiwania klientów na dostarczany produkt (NISKIE).
