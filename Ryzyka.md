@@ -2,7 +2,7 @@
 * Projekt dopasowany do potrzeb Klientów (ŚREDNIE). 
 * Projekt dopasowany do profilu Dostawcy (NISKIE).
 * Oczekiwania klientów na dostarczany produkt (NISKIE).
-# Ryzyka
+# Ryzyka dotyczące podejmowania decyzji
 * Wpływ polityczny (WYSOKI)
 * Dogodny termin dostarczenia (NISKIE)
 * Użyta technologia (ŚREDNIE)
@@ -19,7 +19,7 @@
 # Development Proces
 * Wczesna wykrywanie błędów (ŚREDNIE)
 * Wykrywanie defektów (ŚREDNIE)
-# nfShUS
+# Środowisko deweloperskie
 * Dostępność narzędzi (NISKIE)
 * Wsparcie partnerów (NISKIE)
 * Ustalenie warunków kontraktu (ŚREDNIE)
