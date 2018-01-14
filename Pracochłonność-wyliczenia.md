@@ -8,5 +8,6 @@
 |UCP|80.0445|UUCP*TCF*ECF|
 
 Pracochłoność dla **PF=20** wynosi **1600.89**
+
 Pracochłoność dla **PF=38** wynosi **3041,691**
 
