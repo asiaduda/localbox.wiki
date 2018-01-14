@@ -11,3 +11,6 @@
 
 
 **ECF=0.86**
+
+Link 
+https://www.michalwolski.pl/2009/10/metoda-punktw-przypadkw-uzycia/
