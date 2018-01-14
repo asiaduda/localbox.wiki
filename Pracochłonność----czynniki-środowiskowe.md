@@ -10,4 +10,4 @@
 |E8|-1.0|1|Trudność języka programowania|
 
 
-**ECF=18**
+**ECF=0.86**
